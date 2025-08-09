@@ -1,0 +1,3 @@
+server= XMGlobal-MT5 7
+login= 313944278
+pass= Andro13112001@
